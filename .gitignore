@@ -1,0 +1,9 @@
+cdk/node_modules/
+cdk/cdk.out/
+cdk/dist/
+**/__pycache__/
+**/*.pyc
+.DS_Store
+submission.zip
+Assignment1.txt
+Assignment2.txt

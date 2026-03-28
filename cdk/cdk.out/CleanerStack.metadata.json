@@ -1,0 +1,56 @@
+{
+  "/CleanerStack/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/CleanerStack/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/CleanerStack/CleanerLambda/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CleanerLambdaADF65AF3"
+    }
+  ],
+  "/CleanerStack/CleanerSchedule/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CleanerSchedule7BE117C3"
+    }
+  ],
+  "/CleanerStack/CleanerSchedule/AllowEventRuleCleanerStackCleanerLambda8332B032": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CleanerScheduleAllowEventRuleCleanerStackCleanerLambda8332B03263846F93"
+    }
+  ],
+  "/CleanerStack/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    }
+  ],
+  "/CleanerStack/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    }
+  ],
+  "/CleanerStack/CleanerLambda/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CleanerLambdaServiceRole9F5C3FC0"
+    }
+  ],
+  "/CleanerStack/CleanerLambda/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CleanerLambdaServiceRoleDefaultPolicy04CE099E"
+    }
+  ]
+}

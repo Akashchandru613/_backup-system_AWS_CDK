@@ -1,0 +1,34 @@
+{
+  "version": "53.0.0",
+  "files": {
+    "d4bbcfcca0047a199f0d9c7dc3c19deaf81fb3e9b1c345c6ebae1ce1c24237ff": {
+      "displayName": "CleanerLambda/Code",
+      "source": {
+        "path": "asset.d4bbcfcca0047a199f0d9c7dc3c19deaf81fb3e9b1c345c6ebae1ce1c24237ff",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-7ddeadac": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "d4bbcfcca0047a199f0d9c7dc3c19deaf81fb3e9b1c345c6ebae1ce1c24237ff.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "ddbbda9f950c0c90dbb7e78e7583def8118fa7bdd7975f529af4b29735102976": {
+      "displayName": "CleanerStack Template",
+      "source": {
+        "path": "CleanerStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-97722013": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "ddbbda9f950c0c90dbb7e78e7583def8118fa7bdd7975f529af4b29735102976.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}

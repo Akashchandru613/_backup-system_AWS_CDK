@@ -1,0 +1,128 @@
+{
+  "/StorageStack/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+      "data": true
+    }
+  ],
+  "/StorageStack/SrcBucketNameOutput": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SrcBucketNameOutput"
+    }
+  ],
+  "/StorageStack/DstBucketNameOutput": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DstBucketNameOutput"
+    }
+  ],
+  "/StorageStack/TableNameOutput": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "TableNameOutput"
+    }
+  ],
+  "/StorageStack/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/StorageStack/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/StorageStack/BucketSrc/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketSrcC4B3B950"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/StorageStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+    }
+  ],
+  "/StorageStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+    }
+  ],
+  "/StorageStack/BucketDst/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketDst5E5B756C"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/StorageStack/TableT/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "TableT6F931A8A"
+    }
+  ],
+  "/StorageStack/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    }
+  ],
+  "/StorageStack/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    }
+  ],
+  "/StorageStack/BucketSrc/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketSrcPolicy0258F7DD"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/StorageStack/BucketSrc/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketSrcAutoDeleteObjectsCustomResource7CB39F10"
+    }
+  ],
+  "/StorageStack/BucketDst/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketDstPolicyDF64B379"
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/StorageStack/BucketDst/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BucketDstAutoDeleteObjectsCustomResource1F80C62B"
+    }
+  ]
+}
